@@ -8,7 +8,7 @@ heading = 'Cloud & platform architect, geek at heart'
 
 Hi, I'm Tommy Eriksen, a senior cloud and platform architect in Denmark. I've spent 25 years on infrastructure and platforms: building them, running them and deciding where they should go next. Eight of those years were in Danish banking technology, where I led departments and owned platforms supporting more than 20% of Danish banking customers. Today I work on AWS and Azure at Lundbeck, and I'm the infrastructure architect behind We Are Falcon's live-TV software, where AI agents write a good part of the infrastructure code and I own the architecture and the guardrails.
 
-Most of what I write here comes back to two questions.
+Most of what I write here comes back to two questions. Underneath both sits the same rule of thumb: if a decision is expensive to redo, a human makes it.
 
 ## How do you let AI agents do real work without handing over the responsibility?
 
@@ -20,6 +20,7 @@ Most of what I write here comes back to two questions.
 
 - [Why I'm suspicious of an empty queue]({{< ref "posts/suspicious-of-an-empty-queue" >}})
 - [From dead box to log in]({{< ref "posts/from-dead-box-to-log-in" >}})
+- [The backup that needed the network]({{< ref "posts/the-backup-that-needed-the-network" >}})
 
 ## And a bit of the person behind it
 
