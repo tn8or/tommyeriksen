@@ -12,7 +12,7 @@ Gørlev / Copenhagen area, Denmark · [t@tommyeriksen.dk](mailto:t@tommyeriksen.
 
 ## Profile
 
-I'd rather own whether a platform works than just have opinions on how it should. In 25 years in IT, eight of them at BEC Financial Technologies in Danish banking, I have owned roadmaps and priorities for cloud, integration and operations platforms, and worked with engineers, architects, security and consuming teams until the first systems ran in production. Today I'm Senior Cloud Architect at Lundbeck. On the side I own the infrastructure behind We Are Falcon's live-TV software, where AI agents write and test the infrastructure changes and I own the guardrails and the production accountability. I use AI thoughtfully, and human judgment stays accountable. I'm calm when things are on fire, and direct, usually with a smile.
+I'd rather own whether a platform works than just have opinions on how it should. In 25 years in IT, eight of them at BEC Financial Technologies in Danish banking, I have owned roadmaps and priorities for cloud, integration and operations platforms, and worked with engineers, architects, security and consuming teams until the first systems ran in production. Today I'm Senior Cloud Architect at Lundbeck. On the side I'm the infrastructure architect behind We Are Falcon's live-TV software. I own the architecture and the infrastructure code; AI agents write and test the changes, and I own the guardrails and the production accountability. I use AI thoughtfully, and human judgment stays accountable. I'm calm when things are on fire, and direct, usually with a smile.
 
 **What I'm looking for:** real mandate over a technical platform's direction, roadmap and architecture decisions, as Platform PM/TPM, Platform Lead, Cloud/Platform/Infrastructure Architect, Cloud Platform Owner or CCoE Lead. Ideally about 60–70% direction, roadmap and stakeholders, and 30–40% hands-on close to production. People leadership is welcome but not the core.
 
@@ -36,7 +36,7 @@ Secure, scalable cloud platforms on AWS and Azure in a regulated pharma organisa
 
 ### We Are Falcon · Infrastructure Architect (part-time) · 2026–present
 
-I own the infrastructure behind We Are Falcon's live-TV software (Falcon Play, Rundown and Media Server): the architecture, the infrastructure code and keeping it running in production. The application code running on top is not part of my role. Since January 2026 all delivery has been AI-augmented. Agents write and test the infrastructure changes, and I own the guardrails and put the changes into production.
+I'm the infrastructure architect behind We Are Falcon's live-TV software (Falcon Play, Rundown and Media Server): I own the architecture and the infrastructure code, and keep the platform running in production. The application code running on top is not part of my role. Since January 2026 all delivery has been AI-augmented. Agents write and test the infrastructure changes, and I own the guardrails and put the changes into production.
 
 - Architecture and operation of a full private cloud: network, firewalls, isolated zones, central load balancing, VPN.
 - Automated provisioning and operation of the playout machines, plus unified monitoring and alerting, and documented recovery of both the database and the whole platform.
