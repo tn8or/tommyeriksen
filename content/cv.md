@@ -12,27 +12,28 @@ Gørlev / Copenhagen area, Denmark · [t@tommyeriksen.dk](mailto:t@tommyeriksen.
 
 ## Profile
 
-I'd rather own whether a platform works than just have opinions on how it should. In 25 years in IT, eight of them at BEC Financial Technologies in Danish banking, I have owned roadmaps and priorities for cloud, integration and operations platforms, and worked with engineers, architects, security and consuming teams until the first systems ran in production. Today I'm Senior Cloud Architect at Lundbeck. On the side I'm the infrastructure architect behind We Are Falcon's live-TV software. I own the architecture and the infrastructure code; AI agents write and test the changes, and I own the guardrails and the production accountability. I use AI thoughtfully, and human judgment stays accountable. I'm calm when things are on fire, and direct, usually with a smile.
+I'd rather own whether a platform works than just have opinions on how it should. In 25 years in IT, eight of them at BEC Financial Technologies in Danish banking, I have owned roadmaps and priorities for cloud, integration and operations platforms, and worked with engineers, architects, security and consuming teams until the first systems ran in production. Today I'm Senior Cloud Architect at Lundbeck, where I own the GitHub and Palo Alto Cortex Cloud platforms and govern AWS and Azure in a regulated setting. On the side I'm the infrastructure architect behind We Are Falcon's live-TV software. I own the architecture and the infrastructure code; AI agents write and test the changes, and I own the guardrails and the production accountability. I use AI thoughtfully, and human judgment stays accountable. I'm calm when things are on fire, and direct, usually with a smile.
 
 **What I'm looking for:** real mandate over a technical platform's direction, roadmap and architecture decisions, as Platform PM/TPM, Platform Lead, Cloud/Platform/Infrastructure Architect, Cloud Platform Owner or CCoE Lead. Ideally about 60–70% direction, roadmap and stakeholders, and 30–40% hands-on close to production. People leadership is welcome but not the core.
 
 ## Key strengths
 
-- **Platform ownership:** roadmap and prioritisation for technical platforms, taken into production (Azure CCoE, API Connect, Kafka).
+- **Platform ownership:** roadmap and prioritisation for technical platforms, taken into production (Azure CCoE, API Connect, Kafka), and today GitHub and Cortex Cloud at Lundbeck.
 - **Architecture close to production:** Azure, AWS and private cloud: network, firewalling, load balancing, provisioning, recovery.
 - **AI-augmented engineering with guardrails:** agents implement and test, while human approval gates, automated review loops and production accountability stay with people.
-- **Regulated environments:** eight years in Danish banking technology, now pharma. I build security, resilience and compliance into the platform as guardrails from the start.
+- **Regulated environments:** eight years in Danish banking technology, now GxP-regulated pharma, including service qualification. I build security, resilience and compliance into the platform as guardrails from the start.
 - **Incidents and resilience:** Log4Shell Major Incident Owner across 400+ systems; business continuity and DR governance.
 
 ## Experience
 
 ### Lundbeck · Senior Cloud Architect, Infrastructure Architecture · 2026–present
 
-Secure, scalable cloud platforms on AWS and Azure in a regulated pharma organisation, combining cloud engineering with AI-augmented engineering in support of Lundbeck's Bionic strategy.
+Cloud platforms on AWS and Azure in a regulated (GxP) pharma organisation. I own two of the platforms engineers build and secure on, GitHub and Palo Alto Cortex Cloud, and govern the managed AWS and Azure platform in a team of two.
 
-- Advise on cloud architecture, governance, security, operations and cost management.
-- Platform operations across AWS and Azure, including public-cloud connectivity via Cisco SD-WAN.
-- Design agentic AI workflows for analysis, evidence gathering, automation and consistent engineering decisions, with human control, traceability and clear approval points.
+- **GitHub:** platform architect and owner. I'm setting up the operating model, SOPs and documentation for GitHub Enterprise Cloud.
+- **Cloud security posture:** system owner of Palo Alto Cortex Cloud since October 2026. I wrote the implementation approach for replacing Prisma Cloud, took it to the stakeholders, and run the vendor dialogue, the sandbox and the qualification (IQ and test protocols).
+- **Managed AWS and Azure platform:** account and subscription provisioning, network connectivity (transit gateways, VPCs, SD-WAN) and qualification and exceptions for new cloud services under GxP.
+- **AI-assisted documentation:** built plugins that draft controlled-infrastructure documentation and give engineers read-only access to AWS and Azure through MCP servers. Shared with the architecture team, planned for broader adoption.
 
 ### We Are Falcon · Infrastructure Architect (part-time) · 2026–present
 
@@ -94,8 +95,10 @@ Partner & CTO at Rackhosting.com (2001–2012), infrastructure consultant at Cor
 ## Skills and tools
 
 - **Platform & product:** roadmap, prioritisation, stakeholder management, SAFe, agile, Jira, Confluence
-- **Cloud & infrastructure:** Azure (CAF, Enterprise Scale), AWS, private cloud, networking, firewalling, load balancing, Cisco SD-WAN, OpenShift, Kubernetes, Docker
-- **AI-augmented engineering:** agentic workflows, automated review loops, approval gates, traceability
+- **Cloud & infrastructure:** Azure (CAF, Enterprise Scale), AWS (Transit Gateway, VPC), private cloud, networking, firewalling, load balancing, Cisco SD-WAN, OpenShift, Kubernetes, Docker
+- **Platform security & developer platform:** Palo Alto Cortex Cloud and Prisma Cloud, GitHub Enterprise Cloud, GitHub Advanced Security, Dependabot
+- **Regulated environments:** GxP qualification (IQ and test protocols, impact assessment, QA exceptions)
+- **AI-augmented engineering:** agentic workflows, automated review loops, approval gates, traceability, MCP servers, ChatGPT and Codex plugins and skills
 - **Automation & observability:** Ansible, SaltStack, Python, GitHub automation, Jenkins, Azure DevOps, Grafana stack, Prometheus, Elastic Stack
 
 ## Certifications

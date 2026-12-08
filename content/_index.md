@@ -6,7 +6,7 @@ aliases = ['/start-here/']
 heading = 'Cloud & platform architect, geek at heart'
 +++
 
-Hi, I'm Tommy Eriksen, a senior cloud and platform architect in Denmark. I've spent 25 years on infrastructure and platforms: building them, running them and deciding where they should go next. Eight of those years were in Danish banking technology, where I led departments and owned platforms supporting more than 20% of Danish banking customers. Today I work on AWS and Azure at Lundbeck, and I'm the infrastructure architect behind We Are Falcon's live-TV software, where AI agents write a good part of the infrastructure code and I own the architecture and the guardrails.
+Hi, I'm Tommy Eriksen, a senior cloud and platform architect in Denmark. I've spent 25 years on infrastructure and platforms: building them, running them and deciding where they should go next. Eight of those years were in Danish banking technology, where I led departments and owned platforms supporting more than 20% of Danish banking customers. Today I own GitHub and Palo Alto Cortex Cloud and govern AWS and Azure at Lundbeck, and I'm the infrastructure architect behind We Are Falcon's live-TV software, where AI agents write a good part of the infrastructure code and I own the architecture and the guardrails.
 
 Most of what I write here comes back to two questions. Underneath both sits the same rule of thumb: if a decision is expensive to redo, a human makes it.
 
