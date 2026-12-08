@@ -37,12 +37,13 @@ Cloud platforms on AWS and Azure in a regulated (GxP) pharma organisation. I own
 
 ### We Are Falcon · Infrastructure Architect (part-time) · 2026–present
 
-I'm the infrastructure architect behind We Are Falcon's live-TV software (Falcon Play, Rundown and Media Server): I own the architecture and the infrastructure code, and keep the platform running in production. The application code running on top is not part of my role. Since January 2026 all delivery has been AI-augmented. Agents write and test the infrastructure changes, and I own the guardrails and put the changes into production.
+I'm the infrastructure architect behind We Are Falcon's live-TV software (Falcon Play, Rundown and Media Server): I own the architecture and the infrastructure code, and keep the platform running in production. The application code running on top is not part of my role. From the get-go, all delivery has been AI-augmented. Agents write and test the infrastructure changes, and I own the guardrails and put the changes into production.
 
-- Architecture and operation of a full private cloud: network, firewalls, isolated zones, central load balancing, VPN.
-- Automated provisioning and operation of the playout machines, plus unified monitoring and alerting, and documented recovery of both the database and the whole platform.
-- Made AI-augmented delivery the standard way of working: agents commit to the repository that production runs from. So far that's 500+ commits and 90+ merged changes, including production fixes written by agents.
-- I own the guardrails: human approval gates before production, automated review that sends changes back to the agent that wrote them, and learning loops that carry approved learnings into a shared knowledge base. Accountability for production stays with me.
+- Architecture and operation of a full private cloud: network, firewalls, isolated zones, central load balancing and VPN, with Cloudflare at the edge and DNS managed as code. Automated provisioning of the playout stations, unified monitoring and alerting, and documented recovery of both the database and the whole platform.
+- Post-quantum in production: hybrid post-quantum key exchange (X25519MLKEM768) on the edge load balancers, SSH and VPN, with legacy key exchange removed.
+- Made AI-augmented delivery the standard way of working, at scale: Claude, Cursor and Codex each work through one issue, one branch and one pull request, and a human merges. Against estimates for doing the same work by hand, that's roughly 2.5–3 times faster. Deploys and CI only run what a change actually touches.
+- I own the guardrails: agents can't merge and have no access to production, secrets or the machines. Policy rules are enforced by a ratchet check in CI that catches secrets, disabled certificate checks and loose permissions. Automated review sends changes back to the agent that wrote them, and learning loops carry approved learnings into a shared knowledge base.
+- Led the incident response on php2shell, a critical PHP remote code execution vulnerability: PHP hardening, AppArmor on php-fpm, an audit of all webroots and alerting on AppArmor denials.
 
 ### BEC Financial Technologies · 2018–2026
 
@@ -95,7 +96,7 @@ Partner & CTO at Rackhosting.com (2001–2012), infrastructure consultant at Cor
 ## Skills and tools
 
 - **Platform & product:** roadmap, prioritisation, stakeholder management, SAFe, agile, Jira, Confluence
-- **Cloud & infrastructure:** Azure (CAF, Enterprise Scale), AWS (Transit Gateway, VPC), private cloud, networking, firewalling, load balancing, Cisco SD-WAN, OpenShift, Kubernetes, Docker
+- **Cloud & infrastructure:** Azure (CAF, Enterprise Scale), AWS (Transit Gateway, VPC), private cloud, networking, firewalling, load balancing, Cloudflare, post-quantum TLS and SSH, Cisco SD-WAN, OpenShift, Kubernetes, Docker
 - **Platform security & developer platform:** Palo Alto Cortex Cloud and Prisma Cloud, GitHub Enterprise Cloud, GitHub Advanced Security, Dependabot
 - **Regulated environments:** GxP qualification (IQ and test protocols, impact assessment, QA exceptions)
 - **AI-augmented engineering:** agentic workflows, automated review loops, approval gates, traceability, MCP servers, ChatGPT and Codex plugins and skills
