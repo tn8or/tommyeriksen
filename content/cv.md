@@ -41,7 +41,7 @@ I'm the infrastructure architect behind We Are Falcon's live-TV software (Falcon
 
 - Architecture and operation of a full private cloud: network, firewalls, isolated zones, central load balancing and VPN, with Cloudflare at the edge and DNS managed as code. Automated provisioning of the playout stations, unified monitoring and alerting, and documented recovery of both the database and the whole platform.
 - Post-quantum in production: hybrid post-quantum key exchange (X25519MLKEM768) on the edge load balancers, SSH and VPN, with legacy key exchange removed.
-- Made AI-augmented delivery the standard way of working, at scale: Claude, Cursor and Codex each work through one issue, one branch and one pull request, and a human merges. Measured against my own estimates, that's roughly 2.5–3 times what I'd get done by hand. Deploys and CI only run what a change actually touches.
+- Made AI-augmented delivery the standard way of working, at scale: Claude, Cursor and Codex each work through one issue, one branch and one pull request, and a human merges. Against estimates for doing the same work by hand, that's roughly 2.5–3 times faster. Deploys and CI only run what a change actually touches.
 - I own the guardrails: agents can't merge and have no access to production, secrets or the machines. Policy rules are enforced by a ratchet check in CI that catches secrets, disabled certificate checks and loose permissions. Automated review sends changes back to the agent that wrote them, and learning loops carry approved learnings into a shared knowledge base.
 - Led the incident response on php2shell, a critical PHP remote code execution vulnerability: PHP hardening, AppArmor on php-fpm, an audit of all webroots and alerting on AppArmor denials.
 
