@@ -37,7 +37,7 @@ Cloud platforms on AWS and Azure in a regulated (GxP) pharma organisation. I own
 
 ### We Are Falcon · Infrastructure Architect (part-time) · 2026–present
 
-I'm the infrastructure architect behind We Are Falcon's live-TV software (Falcon Play, Rundown and Media Server): I own the architecture and the infrastructure code, and keep the platform running in production. The application code running on top is not part of my role. Since January 2026 all delivery has been AI-augmented. Agents write and test the infrastructure changes, and I own the guardrails and put the changes into production.
+I'm the infrastructure architect behind We Are Falcon's live-TV software (Falcon Play, Rundown and Media Server): I own the architecture and the infrastructure code, and keep the platform running in production. The application code running on top is not part of my role. From the get-go, all delivery has been AI-augmented. Agents write and test the infrastructure changes, and I own the guardrails and put the changes into production.
 
 - Architecture and operation of a full private cloud: network, firewalls, isolated zones, central load balancing and VPN, with Cloudflare at the edge and DNS managed as code. Automated provisioning of the playout stations, unified monitoring and alerting, and documented recovery of both the database and the whole platform.
 - Post-quantum in production: hybrid post-quantum key exchange (X25519MLKEM768) on the edge load balancers, SSH and VPN, with legacy key exchange removed.
