@@ -12,6 +12,8 @@ With AI, I make pretty conscious choices too :-)
 
 I've also written about [what my agents aren't allowed to do](https://tommyeriksen.dk/posts/what-my-agents-arent-allowed-to-do/) at work.
 
+![A window labelled me, the whole picture. A smaller blue frame labelled AI chat, what it sees, covers four blocks: a large one for geeky stuff and three smaller ones for edits of my writing, work and puppy-tending. Outside the frame, nine grey dashed boxes sit under out of view, stays with me: my kids, the rest of the family, friends, health, finances, politics, passwords and logins, private messages, and beliefs. Caption: It sees the parts I pick.](me-view_v5_wide.png)
+
 ## The bits that stay with me
 
 So. I use AI for a lot of things, and I'm not shy about it. At work my agents write infrastructure code. Outside work it helps me edit my writing and most of my geeky shenanigans. It's a genuinely helpful tool in a lot of areas.
