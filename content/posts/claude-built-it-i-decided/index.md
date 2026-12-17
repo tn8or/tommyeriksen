@@ -3,7 +3,7 @@ date = '2027-01-14'
 draft = false
 title = "Claude built it. I decided."
 description = "Claude wrote the code for my podcast app. What it couldn't do was decide what the app should be, or whether a build was good enough to ship."
-tags = ['ai-agents', 'ai-in-practice', 'ways-of-working']
+tags = ['ai-agents', 'ai-in-practice', 'lessons-learned']
 images = ['who-did-what_wide.png']
 +++
 
