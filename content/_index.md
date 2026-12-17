@@ -14,13 +14,14 @@ Most of what I write here comes back to two questions. Underneath both sits the 
 
 - [Making myself redundant?]({{< ref "posts/making-myself-redundant" >}})
 - [What my agents aren't allowed to do]({{< ref "posts/what-my-agents-arent-allowed-to-do" >}})
+- [A rules file is not a fence]({{< ref "posts/a-rules-file-is-not-a-fence" >}})
 - [Brilliant at filtering, rubbish at being you]({{< ref "posts/ai-and-job-applications" >}})
 
 ## How do you set a platform direction that actually lands in production?
 
+- [The backup that needed the network]({{< ref "posts/the-backup-that-needed-the-network" >}})
 - [Why I'm suspicious of an empty queue]({{< ref "posts/suspicious-of-an-empty-queue" >}})
 - [From dead box to log in]({{< ref "posts/from-dead-box-to-log-in" >}})
-- [The backup that needed the network]({{< ref "posts/the-backup-that-needed-the-network" >}})
 
 ## And a bit of the person behind it
 
