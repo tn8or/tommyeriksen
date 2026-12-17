@@ -4,7 +4,7 @@ draft = false
 title = "Queuecumber is out"
 description = "A free, open source podcast player for iPhone, iPad, Apple TV and CarPlay that builds your queue on your device. No account, no analytics, no server."
 tags = ['ai-agents', 'ai-in-practice']
-images = ['queuecumber-site.png']
+images = ['queuecumber-site_wide.png']
 +++
 
 ![The Queuecumber website: "Your podcasts, lined up and kept to yourself." Next to it, an iPhone shows the app's Up Next queue, with checkmarks for no account, no tracking, no Queuecumber server and open source.](queuecumber-site.png)
