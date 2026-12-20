@@ -37,9 +37,11 @@ If it's free, am I the product? No. It's just good, old-fashioned open source. T
 
 ## How it was built
 
-I built it in a few weeks with Claude as my development team: I set the direction and made the calls, Claude wrote the code, the tests and the pull requests, and I tested every build on my own phone, in the car and on the TV before it shipped. More about how that worked in a later post.
+I built it in under two weeks with Claude as my development team: I set the direction and made the calls, Claude wrote the code, the tests and the pull requests, and I tested every build on my own phone, in the car and on the TV before it shipped. More about how that worked in a later post.
 
 ## Try it
+
+It's at its best in the car: with CarPlay, your Up Next queue is right there on the dashboard.
 
 I hope it's useful to others too. If you find a bug or miss something, [open an issue on GitHub](https://github.com/tn8or/QueueCumber/issues). That's where I'll look first.
 
