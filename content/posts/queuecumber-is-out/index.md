@@ -37,7 +37,7 @@ If it's free, am I the product? No. It's just good, old-fashioned open source. T
 
 ## How it was built
 
-I built it in a few weeks with Claude as my development team: I set the direction and made the calls, Claude wrote the code, the tests and the pull requests, and I tested every build on my own phone, in the car and on the TV before it shipped. More about how that worked in a later post.
+I built it in under two weeks with Claude as my development team: I set the direction and made the calls, Claude wrote the code, the tests and the pull requests, and I tested every build on my own phone, in the car and on the TV before it shipped. More about how that worked in a later post.
 
 ## Try it
 
