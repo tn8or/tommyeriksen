@@ -2,6 +2,7 @@
 date = '2026-12-21'
 draft = false
 title = "Queuecumber is out"
+seoTitle = "Queuecumber is out: a private, open source podcast app"
 description = "A free, open source podcast player for iPhone, iPad, Apple TV and CarPlay that builds your queue on your device. No account, no analytics, no server."
 tags = ['ai-agents', 'ai-in-practice']
 images = ['queuecumber-site_wide.png']

@@ -2,6 +2,7 @@
 date = '2026-12-23'
 draft = false
 title = "Reducing the noise"
+seoTitle = "Reducing the noise: what's allowed to interrupt me"
 description = "Four things are allowed to interrupt me. Everything else waits until I decide to take a break, and that includes my agents."
 tags = ['ways-of-working']
 +++

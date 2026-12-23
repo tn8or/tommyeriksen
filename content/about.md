@@ -1,5 +1,6 @@
 +++
 title = "About"
+seoTitle = "About me: cloud architect, family man, track racer"
 description = "Tommy Eriksen: cloud and platform architect from western Zealand, family man and Sunday track racer on a 1998 Aprilia RSV Mille."
 +++
 

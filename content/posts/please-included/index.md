@@ -2,6 +2,7 @@
 date = '2026-11-12'
 draft = false
 title = "Please included"
+seoTitle = "Please included: how I talk to my AI agents"
 description = "I try to talk to my AI agents the way I'd like to talk to people. The tone I use shapes the tone they answer in, and it trains me."
 tags = ['ways-of-working', 'ai-in-practice']
 +++
