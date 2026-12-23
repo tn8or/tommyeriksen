@@ -2,6 +2,7 @@
 date = '2026-11-26'
 draft = false
 title = "Mind the tail"
+seoTitle = "Mind the tail: AI agents and collateral damage"
 description = "Puppies don't know they have a back half, and neither do agents. Twice an enthusiastic helper knocked something over, and what I do now."
 tags = ['ai-agents']
 +++

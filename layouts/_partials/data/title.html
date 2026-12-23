@@ -2,6 +2,8 @@
   Overrides Stack's title partial (used by <title>, og:title, twitter:title)
   so every title carries the author's name for search and sharing:
   home → params.seo.homeTitle, others → "<page title> · <author>".
+  Front matter `seoTitle` replaces the page title here only, so a short
+  on-page heading can get a longer, more descriptive search title.
 */ -}}
 {{- $author := site.Params.author -}}
 {{- $title := slice -}}
@@ -12,7 +14,7 @@
 {{- if .IsHome -}}
   {{- $title = $title | append (site.Params.seo.homeTitle | default $author | default site.Title) -}}
 {{- else -}}
-  {{- $title = $title | append .Title -}}
+  {{- $title = $title | append (.Params.seoTitle | default .Title) -}}
   {{- with $author -}}{{- $title = $title | append . -}}{{- end -}}
 {{- end -}}
 {{- return delimit $title " · " -}}
