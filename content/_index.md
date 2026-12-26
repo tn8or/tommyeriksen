@@ -27,6 +27,11 @@ Most of what I write here comes back to two questions. Underneath both sits the 
 
 - [The day we got phished]({{< ref "posts/the-day-we-got-phished" >}})
 
+## Things I'm building on the side
+
+- [Queuecumber](https://queuecumber.dk/) is a podcast app that guesses what you want to hear next, so you don't have to fiddle with a queue. It does the guessing on your own device, and it doesn't sell you as the product. Free on the App Store for iPhone and iPad, and [open source](https://github.com/tn8or/Queuecumber).
+- [Late Developer](https://latedeveloper.dk/) is an app for the photos you took and forgot about. It goes through your library on the phone, picks out a few good ones and develops them while you are busy. Still in the darkroom, for iPhone and Android.
+
 If you'd rather follow along, I'm on [LinkedIn](https://www.linkedin.com/in/toeriksen/) and [Bluesky](https://bsky.app/profile/tommyeriksen.dk).
 
 For the full background, see [About]({{< ref "about.md" >}}) and my [CV]({{< ref "cv.md" >}}).
