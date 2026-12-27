@@ -31,6 +31,7 @@ Most of what I write here comes back to two questions. Underneath both sits the 
 
 - [Queuecumber](https://queuecumber.dk/) is a podcast app that guesses what you want to hear next, so you don't have to fiddle with a queue. It does the guessing on your own device, and it doesn't sell you as the product. Free on the App Store for iPhone and iPad, and [open source](https://github.com/tn8or/Queuecumber).
 - [Late Developer](https://latedeveloper.dk/) is an app for the photos you took and forgot about. It goes through your library on the phone, picks out a few good ones and develops them while you are busy. Still in the darkroom, for iPhone and Android.
+- [Rootcellar](https://rootcellar.dk/) is an [open-source](https://github.com/tn8or/rootcellar) backup app for Mac and Windows, currently in development. It will make encrypted backups to your own storage with restic and email you when something needs attention.
 
 If you'd rather follow along, I'm on [LinkedIn](https://www.linkedin.com/in/toeriksen/) and [Bluesky](https://bsky.app/profile/tommyeriksen.dk).
 
