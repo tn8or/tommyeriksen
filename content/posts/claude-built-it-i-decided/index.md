@@ -50,7 +50,7 @@ So far, feedback comes through the support page and text messages, because I kno
 
 Not much, so far. The interesting part starts now: there's an Android version in the works, built against the same shared tests. If the idea holds, those tests should keep the two apps behaving like one product. If it doesn't, I'll find out soon enough.
 
-If you're on Android and want to help find out, I'm looking for testers. Join the [test group](https://groups.google.com/g/queuecumber-test), and you'll hear from me when the test is ready.
+If you're on Android and want to help find out, I'm looking for testers. Join the [test group](https://groups.google.com/g/queuecumber-test/about), and you'll hear from me when the test is ready.
 
 ## One thing to steal
 

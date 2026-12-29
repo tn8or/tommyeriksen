@@ -51,6 +51,8 @@ It's at its best in the car: with CarPlay, your Up Next queue is right there on 
 
 Not there yet: reordering Up Next by hand and pinning shows.
 
+On Android? A version is on its way, and I'm looking for testers. Join the [test group](https://groups.google.com/g/queuecumber-test/about), and you'll get an email when the test starts.
+
 I hope it's useful to others too. If you find a bug or miss something, [open an issue on GitHub](https://github.com/tn8or/QueueCumber/issues). That's where I'll look first.
 
 [Get it on the App Store](https://apps.apple.com/app/id6842800112), or read more at [queuecumber.dk](https://queuecumber.dk).
